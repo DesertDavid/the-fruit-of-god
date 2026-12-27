@@ -1,0 +1,88 @@
+The Fruit of God - Freeware License
+
+Copyright (c) 2026 DesertDavid. All rights reserved.
+
+"The Software" means The Fruit of God browser for Windows: its installer,
+its portable version and the updates published at
+https://github.com/DesertDavid/the-fruit-of-god
+
+
+1. What you may do
+
+   You may, free of charge:
+
+   a) install and use the Software on any number of computers, for personal
+      or business use;
+
+   b) give unmodified copies of the installer or the portable version to
+      other people, as long as this license stays with them and you do not
+      charge for them.
+
+
+2. What you may not do
+
+   Without written permission from the copyright holder you may not:
+
+   a) sell, rent or lease the Software, or bundle it with something that is
+      sold;
+
+   b) modify the Software, or decompile, disassemble or reverse engineer it,
+      except where the law gives you that right regardless of this license;
+
+   c) remove or change its name, icon, notices or this license, or present
+      the Software as your own work;
+
+   d) distribute changed copies, or copies that have other software added to
+      them;
+
+   e) use the Software to break the law.
+
+
+3. Ownership
+
+   The Software is licensed, not sold. The copyright holder keeps all rights
+   that this license does not expressly give you. The name "The Fruit of God"
+   and its icon and mascots belong to the copyright holder.
+
+
+4. Third-party software
+
+   The Software is built on and includes software made by others, among them
+   Electron for Content Security (castLabs), Electron, Chromium and Node.js.
+   Those parts remain under their own licenses, and nothing in this license
+   limits the rights those licenses give you. Playback of protected video
+   uses the Widevine Content Decryption Module from Google, which is under
+   Google's own terms.
+
+   The services you visit with the Software (for example Netflix, Prime
+   Video, Twitch, YouTube and Instagram) have their own terms. Following
+   them is your responsibility.
+
+
+5. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+
+6. No liability
+
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OF OR
+   OTHER DEALINGS IN THE SOFTWARE, INCLUDING LOSS OF DATA, LOSS OF ACCOUNTS
+   OR LOSS OF PROFITS.
+
+
+7. Ending
+
+   This license ends automatically if you break it. When it ends you must
+   stop using the Software and delete your copies. Sections 3, 5 and 6 stay
+   in force.
+
+
+8. Changes
+
+   Later versions of the Software may come with a changed license. The
+   license that came with a version applies to that version.
