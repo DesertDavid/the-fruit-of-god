@@ -61,3 +61,7 @@ The browser checks this page by itself and offers **Restart and update** when a 
 ## Built with
 
 [Electron for Content Security](https://github.com/castlabs/electron-releases) by castLabs. Sister project: [Serf Browser](https://github.com/DesertDavid/peasent-browser).
+
+## License and security
+
+Free to use and share, not to sell or change: see the [license](LICENSE). Found a security problem? See the [security policy](SECURITY.md).
